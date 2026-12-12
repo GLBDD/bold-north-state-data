@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "season": "2026-27",
   "schools": [
     {
@@ -36,11 +36,11 @@
       "name": "NC State University",
       "firstSeason": "1912-13",
       "conference": "ACC",
-      "wins": 1871,
+      "wins": 1872,
       "losses": 1175,
-      "games": 3046,
+      "games": 3047,
       "winPct": 0.614,
-      "seasonWins": 8,
+      "seasonWins": 9,
       "seasonLosses": 2,
       "ncaaApps": 30,
       "finalFours": 4,
