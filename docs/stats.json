@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "season": "2026-27",
   "schools": [
     {
       "name": "University of North Carolina",
       "firstSeason": "1910-11",
       "conference": "ACC",
-      "wins": 2425,
+      "wins": 2426,
       "losses": 886,
-      "games": 3311,
+      "games": 3312,
       "winPct": 0.732,
-      "seasonWins": 6,
+      "seasonWins": 7,
       "seasonLosses": 3,
       "ncaaApps": 55,
       "finalFours": 21,
