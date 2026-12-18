@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "season": "2026-27",
   "schools": [
     {
@@ -21,11 +21,11 @@
       "name": "Duke University",
       "firstSeason": "1905-06",
       "conference": "ACC",
-      "wins": 2379,
+      "wins": 2380,
       "losses": 938,
-      "games": 3317,
+      "games": 3318,
       "winPct": 0.717,
-      "seasonWins": 9,
+      "seasonWins": 10,
       "seasonLosses": 2,
       "ncaaApps": 48,
       "finalFours": 18,
