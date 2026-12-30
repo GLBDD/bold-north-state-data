@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "season": "2026-27",
   "schools": [
     {
@@ -37,11 +37,11 @@
       "firstSeason": "1912-13",
       "conference": "ACC",
       "wins": 1873,
-      "losses": 1177,
-      "games": 3050,
+      "losses": 1178,
+      "games": 3051,
       "winPct": 0.614,
       "seasonWins": 10,
-      "seasonLosses": 4,
+      "seasonLosses": 5,
       "ncaaApps": 30,
       "finalFours": 4,
       "titles": 2,
